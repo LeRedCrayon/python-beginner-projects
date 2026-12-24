@@ -1,0 +1,254 @@
+[
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which planet is known as the Red Planet?",
+    "choices": ["Mars", "Venus", "Jupiter", "Mercury"],
+    "answer": "Mars"
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "What gas do plants take in for photosynthesis?",
+    "choices": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"],
+    "answer": "Carbon dioxide"
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "How many legs does a spider have?",
+    "choices": ["8", "6", "10", "12"],
+    "answer": "8"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the largest ocean on Earth?",
+    "choices": ["Pacific", "Atlantic", "Indian", "Arctic"],
+    "answer": "Pacific"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which country has the city of Tokyo?",
+    "choices": ["Japan", "China", "South Korea", "Thailand"],
+    "answer": "Japan"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "On which continent is Egypt's capital, Cairo?",
+    "choices": ["Africa", "Europe", "South America", "Oceania"],
+    "answer": "Africa"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "easy",
+    "question": "Which symbol starts a comment in Python?",
+    "choices": ["#", "//", "--", "%"],
+    "answer": "#"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "easy",
+    "question": "What does print(2 + 3) show in Python?",
+    "choices": ["5", "23", "2 + 3", "6"],
+    "answer": "5"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "easy",
+    "question": "Which of these is a Python list?",
+    "choices": ["[1, 2, 3]", "(1, 2, 3)", "{1, 2, 3}", "\"1, 2, 3\""],
+    "answer": "[1, 2, 3]"
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Which ancient civilization built the pyramids of Giza?",
+    "choices": ["Egyptians", "Romans", "Vikings", "Greeks"],
+    "answer": "Egyptians"
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Who was the first president of the United States?",
+    "choices": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"],
+    "answer": "George Washington"
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Which ship sank after hitting an iceberg in 1912?",
+    "choices": ["Titanic", "Lusitania", "Mayflower", "Bismarck"],
+    "answer": "Titanic"
+  },
+  {
+    "category": "Science",
+    "difficulty": "normal",
+    "question": "What is the chemical symbol for gold?",
+    "choices": ["Au", "Ag", "Go", "Gd"],
+    "answer": "Au"
+  },
+  {
+    "category": "Science",
+    "difficulty": "normal",
+    "question": "Which part of the cell contains most of its DNA?",
+    "choices": ["Nucleus", "Ribosome", "Cell membrane", "Vacuole"],
+    "answer": "Nucleus"
+  },
+  {
+    "category": "Science",
+    "difficulty": "normal",
+    "question": "Which planet is the largest in our solar system?",
+    "choices": ["Jupiter", "Saturn", "Neptune", "Uranus"],
+    "answer": "Jupiter"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "normal",
+    "question": "What is the capital of Australia?",
+    "choices": ["Canberra", "Sydney", "Melbourne", "Perth"],
+    "answer": "Canberra"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "normal",
+    "question": "Which mountain range contains Mount Everest?",
+    "choices": ["Himalayas", "Andes", "Alps", "Rockies"],
+    "answer": "Himalayas"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "normal",
+    "question": "What is the capital of Canada?",
+    "choices": ["Ottawa", "Toronto", "Vancouver", "Montreal"],
+    "answer": "Ottawa"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "normal",
+    "question": "What does len(\"hello\") return in Python?",
+    "choices": ["5", "4", "6", "\"hello\""],
+    "answer": "5"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "normal",
+    "question": "Which Python type stores key-value pairs?",
+    "choices": ["dict", "list", "tuple", "set"],
+    "answer": "dict"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "normal",
+    "question": "What is the index of the first item in a Python list?",
+    "choices": ["0", "1", "-1", "None"],
+    "answer": "0"
+  },
+  {
+    "category": "History",
+    "difficulty": "normal",
+    "question": "In which year did World War II end?",
+    "choices": ["1945", "1918", "1939", "1950"],
+    "answer": "1945"
+  },
+  {
+    "category": "History",
+    "difficulty": "normal",
+    "question": "Who painted the Mona Lisa?",
+    "choices": ["Leonardo da Vinci", "Michelangelo", "Raphael", "Vincent van Gogh"],
+    "answer": "Leonardo da Vinci"
+  },
+  {
+    "category": "History",
+    "difficulty": "normal",
+    "question": "In which year did the Berlin Wall fall?",
+    "choices": ["1989", "1979", "1991", "1961"],
+    "answer": "1989"
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which element has the atomic number 26?",
+    "choices": ["Iron", "Copper", "Nickel", "Zinc"],
+    "answer": "Iron"
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "What is the SI unit of electrical resistance?",
+    "choices": ["Ohm", "Volt", "Ampere", "Watt"],
+    "answer": "Ohm"
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which organ in the human body produces insulin?",
+    "choices": ["Pancreas", "Liver", "Kidney", "Spleen"],
+    "answer": "Pancreas"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the capital of Kazakhstan?",
+    "choices": ["Astana", "Almaty", "Tashkent", "Bishkek"],
+    "answer": "Astana"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the smallest country in the world by area?",
+    "choices": ["Vatican City", "Monaco", "San Marino", "Liechtenstein"],
+    "answer": "Vatican City"
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which African country was formerly called Abyssinia?",
+    "choices": ["Ethiopia", "Sudan", "Kenya", "Ghana"],
+    "answer": "Ethiopia"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "hard",
+    "question": "What does 7 // 2 give in Python?",
+    "choices": ["3", "3.5", "4", "1"],
+    "answer": "3"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "hard",
+    "question": "What does bool([]) return in Python?",
+    "choices": ["False", "True", "None", "An error"],
+    "answer": "False"
+  },
+  {
+    "category": "Programming",
+    "difficulty": "hard",
+    "question": "What is the average time complexity of a hash table lookup?",
+    "choices": ["O(1)", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": "O(1)"
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "question": "In which year was the Magna Carta sealed?",
+    "choices": ["1215", "1066", "1492", "1776"],
+    "answer": "1215"
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "question": "Who was the first person to win two Nobel Prizes?",
+    "choices": ["Marie Curie", "Albert Einstein", "Linus Pauling", "Niels Bohr"],
+    "answer": "Marie Curie"
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "question": "Which treaty formally ended the war between Germany and the Allied Powers in 1919?",
+    "choices": ["Treaty of Versailles", "Treaty of Paris", "Treaty of Tordesillas", "Treaty of Westphalia"],
+    "answer": "Treaty of Versailles"
+  }
+]
