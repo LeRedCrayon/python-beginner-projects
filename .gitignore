@@ -219,5 +219,17 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# My own data stays private
+contacts.csv
+expenses.json
+todos.json
+highscores.json
+hangman_history.json
+hangman_history.broken.json
+*.tmp
+
+# Python leftovers
+__pycache__/
+
 # Streamlit
 .streamlit/secrets.toml
